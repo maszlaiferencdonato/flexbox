@@ -1,0 +1,23 @@
+.kep{
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.options{
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: lightsteelblue;
+}
+.container{
+    padding: 10px;
+    border: 2px solid black;
+    display: flex;
+;
+    
+}
